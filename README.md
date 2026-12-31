@@ -35,4 +35,4 @@ The more real things you hand over, the better it gets: what people say when the
 
 ---
 
-Made by VBASE, the video editor you talk to. When your page is done, make the video for it: https://vbase.studio
+Made by ViralContent-24/7, From Idea to Viral Video - https://www.viralcontent247.com/
