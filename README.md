@@ -35,4 +35,4 @@ The more real things you hand over, the better it gets: what people say when the
 
 ---
 
-Made by ViralContent-24/7, From Idea to Viral Video - https://www.viralcontent247.com/
+Made by ViralContent-24/7, From Idea to Viral Video for short form content creators - https://www.viralcontent247.com/ 
